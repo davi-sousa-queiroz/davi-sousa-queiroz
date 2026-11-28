@@ -28,7 +28,6 @@
 - ⬜ Linux
 - ⬜ Docker
 - ⬜ AWS
-- ⬜ Computer Science Fundamentals
 - ⬜ AI Engineering
 
 ---
