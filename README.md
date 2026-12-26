@@ -19,16 +19,15 @@
 - ✅ CSS
 - ✅ JavaScript
 - 🔄 React
-- ⬜ TypeScript
 - ⬜ PostgreSQL
 - ⬜ FastAPI
 - ⬜ REST APIs
 - ⬜ Authentication
-- ⬜ Tailwind CSS
+- ⬜ TypeScript
+- ⬜ AI Engineering
 - ⬜ Linux
 - ⬜ Docker
 - ⬜ AWS
-- ⬜ AI Engineering
 
 ---
 
